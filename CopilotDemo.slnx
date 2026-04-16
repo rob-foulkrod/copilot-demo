@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/app/">
+    <Project Path="src/app/CopilotDemo.csproj" />
+  </Folder>
+  <Folder Name="/src/test/">
+    <Project Path="src/test/CopilotDemo.Tests.csproj" />
+  </Folder>
+</Solution>
